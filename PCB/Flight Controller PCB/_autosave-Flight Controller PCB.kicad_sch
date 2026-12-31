@@ -339,7 +339,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x05"
+		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -350,7 +350,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 7.62 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -359,7 +359,7 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x05"
+			(property "Value" "Conn_01x04"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -391,7 +391,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -424,9 +424,9 @@
 					)
 				)
 			)
-			(symbol "Conn_01x05_1_1"
+			(symbol "Conn_01x04_1_1"
 				(rectangle
-					(start -1.27 6.35)
+					(start -1.27 3.81)
 					(end 1.27 -6.35)
 					(stroke
 						(width 0.254)
@@ -434,17 +434,6 @@
 					)
 					(fill
 						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
 					)
 				)
 				(rectangle
@@ -492,7 +481,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 5.08 0)
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -510,7 +499,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 2.54 0)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -528,7 +517,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -5.08 -2.54 0)
 					(length 3.81)
 					(name "Pin_3"
 						(effects
@@ -546,7 +535,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at -5.08 -5.08 0)
 					(length 3.81)
 					(name "Pin_4"
 						(effects
@@ -556,24 +545,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1826,6 +1797,12 @@
 		(at 229.87 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
+		(uuid "710014e7-b6f8-476d-8799-8a92f2c83272")
+	)
+	(junction
+		(at 224.79 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
 		(uuid "fb175ae7-1d4e-40ca-97e4-47ecab2ad4cf")
 	)
 	(wire
@@ -1920,6 +1897,26 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 87.63) (xy 237.49 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "413ba462-fd1e-40e9-af77-ed4ca7fce928")
+	)
+	(wire
+		(pts
+			(xy 220.98 95.25) (xy 220.98 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b92e9e0-7f3f-4fae-bef0-6ec3dfde50ef")
+	)
+	(wire
+		(pts
 			(xy 203.2 139.7) (xy 232.41 139.7)
 		)
 		(stroke
@@ -1940,13 +1937,13 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 119.38) (xy 232.41 118.11)
+			(xy 224.79 87.63) (xy 224.79 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6e235e47-8e07-4a96-8e93-bf8bb3926047")
+		(uuid "6b8cc748-4bf9-4200-9658-3dad7bf624d7")
 	)
 	(wire
 		(pts
@@ -1967,6 +1964,16 @@
 			(type default)
 		)
 		(uuid "75359612-6769-4088-9a38-0a7871d2c579")
+	)
+	(wire
+		(pts
+			(xy 237.49 95.25) (xy 220.98 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7afe123a-b4e5-4c94-9c0d-d32393886b78")
 	)
 	(wire
 		(pts
@@ -2030,13 +2037,13 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 107.95) (xy 229.87 104.14)
+			(xy 128.27 76.2) (xy 128.27 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "adf00ce2-6ce0-4b84-8272-1431c0da2426")
+		(uuid "a932bf40-abb5-4882-8b83-8a6e47a56474")
 	)
 	(wire
 		(pts
@@ -2057,6 +2064,16 @@
 			(type default)
 		)
 		(uuid "b7d93cb4-8eb1-4aa1-aee2-f80dcaa7fe40")
+	)
+	(wire
+		(pts
+			(xy 220.98 76.2) (xy 128.27 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dde3a839-2751-434d-b0d2-2f936c6b7e58")
 	)
 	(wire
 		(pts
@@ -2087,6 +2104,26 @@
 			(type default)
 		)
 		(uuid "ea34abf2-e690-4807-933d-a4a06ef8436c")
+	)
+	(wire
+		(pts
+			(xy 229.87 104.14) (xy 229.87 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5527763-b44c-4b95-af4b-48446d4035e8")
+	)
+	(wire
+		(pts
+			(xy 128.27 133.35) (xy 146.05 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f88da2b1-9eff-4a74-86d4-b8464678a9d3")
 	)
 	(wire
 		(pts
@@ -2172,6 +2209,85 @@
 			(project "Flight Controller PCB"
 				(path "/9a207db1-23f5-4c71-8165-5ff2784e849d"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 237.49 90.17 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1883701e-0446-43b8-b03f-8736d52ad9bb")
+		(property "Reference" "#PWR06"
+			(at 231.14 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 233.68 90.1699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 237.49 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 237.49 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6c9c5f83-34da-4a4b-a588-7780b701f6a2")
+		)
+		(instances
+			(project "Flight Controller PCB"
+				(path "/9a207db1-23f5-4c71-8165-5ff2784e849d"
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -2356,6 +2472,94 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 242.57 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "62e408b3-f53b-4268-8eb2-734631f25b1b")
+		(property "Reference" "J2"
+			(at 245.11 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Micro 2-8S BEC – 5V/12V Output"
+			(at 245.11 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 242.57 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 242.57 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 242.57 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "595c344f-9e56-4be3-b54f-aa45ee018ea9")
+		)
+		(pin "2"
+			(uuid "dbed7254-838b-41ef-b7c7-3ab441d6b4cd")
+		)
+		(pin "1"
+			(uuid "f57859b7-0512-4979-a569-64b6f65e942a")
+		)
+		(pin "4"
+			(uuid "67dd2fc9-cddb-4226-9631-4e10b714ec1a")
+		)
+		(instances
+			(project "Flight Controller PCB"
+				(path "/9a207db1-23f5-4c71-8165-5ff2784e849d"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 232.41 134.62 270)
 		(unit 1)
@@ -2436,7 +2640,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 232.41 118.11 270)
+		(at 232.41 119.38 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2447,7 +2651,7 @@
 		(fields_autoplaced yes)
 		(uuid "83fede24-93d5-4578-8739-3764f236474b")
 		(property "Reference" "#PWR05"
-			(at 226.06 118.11 0)
+			(at 226.06 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2458,7 +2662,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 228.6 118.1099 90)
+			(at 228.6 119.3799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2469,7 +2673,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 232.41 118.11 0)
+			(at 232.41 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2480,7 +2684,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 118.11 0)
+			(at 232.41 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2491,7 +2695,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 232.41 118.11 0)
+			(at 232.41 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2508,97 +2712,6 @@
 			(project "Flight Controller PCB"
 				(path "/9a207db1-23f5-4c71-8165-5ff2784e849d"
 					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x05")
-		(at 237.49 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "91413d4d-10d9-4197-bf01-2ae9f0f84479")
-		(property "Reference" "J2"
-			(at 240.03 91.4399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x05"
-			(at 240.03 93.9799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 237.49 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 237.49 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 237.49 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "d4b4cca5-a434-4c21-808b-6e770d1a5b4a")
-		)
-		(pin "1"
-			(uuid "8a13a0b2-e808-480f-b7cc-f015af75fbf0")
-		)
-		(pin "2"
-			(uuid "a89a3574-d20b-4bf9-acb5-87ec8664a772")
-		)
-		(pin "3"
-			(uuid "10977dcb-9131-407d-b67e-5d81cdbc29c0")
-		)
-		(pin "4"
-			(uuid "7cce9c69-6009-45ee-a485-d76e0ea7f303")
-		)
-		(instances
-			(project "Flight Controller PCB"
-				(path "/9a207db1-23f5-4c71-8165-5ff2784e849d"
-					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -3043,6 +3156,85 @@
 			(project "Flight Controller PCB"
 				(path "/9a207db1-23f5-4c71-8165-5ff2784e849d"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 237.49 92.71 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f080fde9-fbec-479f-92e9-f8b92193beea")
+		(property "Reference" "#PWR07"
+			(at 231.14 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 233.68 92.7099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 237.49 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 237.49 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37ea926a-1923-4189-b185-58121a7fcdfa")
+		)
+		(instances
+			(project "Flight Controller PCB"
+				(path "/9a207db1-23f5-4c71-8165-5ff2784e849d"
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
